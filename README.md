@@ -24,4 +24,5 @@ My research and development focus on bridging formal mathematical models with vi
 ---
 
 ### 📌 Featured Research & Educational Project
-* **[Virtual Algorithm Sandbox](https://github.com):** A step-by-step graph algorithm execution engine (BFS, DFS, Prim's, Kruskal's) built with generator-based state snapshots, synchronized pseudocode tracking, and live auxiliary memory inspection.
+* **[Algorithms Virtual Sandbox](https://github.com):** A deterministic graph algorithm execution engine (BFS, DFS, Prim's, Kruskal's) built with generator-based state snapshots, synchronized pseudocode tracking, and live auxiliary memory inspection.
+
