@@ -29,5 +29,7 @@ A benchmarking suite in C++17, Python, and FastAPI comparing treewidth DP, DSATU
 Tech & Tools
 
 • Languages: C++17, Python, TypeScript, JavaScript, Java, SQL
+
 • Theory & Solvers: Graph Theory, Parameterized Algorithms, Automata Theory, Z3 SMT Solver
+
 • Web & Systems: Node.js, Express, FastAPI, React, React Flow, Docker, Linux, Git, LaTeX
