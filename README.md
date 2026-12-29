@@ -1,30 +1,29 @@
-👋 Hi, I'm Dhanyashree R
+Hi, I'm Dhanyashree R
 
-MSc Computer Science Student • Backend & Distributed Systems • Algorithm Design
-Building fault-tolerant distributed infrastructure, scalable API gateways, and deterministic algorithmic execution engines.
+Final-year MSc Computer Science student in Mysuru, India. I spend most of my time working on graph algorithms, parameterized complexity, and backend systems.
 
-🔬 About Me
+About Me
 
-I am a postgraduate Computer Science student in Mysore, India.
-My engineering focus is on applying formal algorithmic foundations to build high-throughput backend systems, resilient microservices, and verifiable, state-driven developer tools.
+I'm currently finishing my Master's degree at the University of Mysore (JSS College of Arts, Commerce and Science), with plans to pursue a PhD in Theoretical and Computational Computer Science.
+I enjoy taking abstract algorithmic ideas—like dynamic programming over tree decompositions or formal state-transition models—and turning them into working, measurable code. Outside of theoretical CS, I also like building reliable backend infrastructure and developer tools.
 
-🎯 Engineering & Algorithmic Focus
+What I'm Working On
 
-• Distributed Systems & API Infrastructure: Designing multi-node API gateways, traffic throttling engines (Token Bucket), and fault-tolerant request routing using Node.js, TypeScript, and Express.
-• Algorithmic Problem Solving: Designing, analyzing, and implementing graph traversals, greedy optimization (MST), dynamic programming, and state-machine execution models in C/C++, Python, and TypeScript.
-• Interactive Execution & Debugging Systems: Architecting lazy-evaluated, state-driven visual sandboxes using TypeScript, React, and React Flow that allow time-travel debugging through algorithm execution.
+• Algorithm Visualization & State Models: Building interactive sandboxes in TypeScript and React that step through graph algorithms (BFS, DFS, Prim's, Kruskal's) using generator-based state snapshots.
+• Distributed Backend Systems: Designing multi-node API gateways, Token Bucket rate limiters, and fault-tolerant routing services in Node.js and TypeScript.
+• Exact & Parameterized Solvers(working): Implementing treewidth-based dynamic programming, branch-and-bound, and Z3 SMT reductions in C++17 and Python to test how different exact paradigms scale on NP-hard graph problems
 
-🛠️ Technical Stack
+Featured Projects
 
-• Languages: C/C++, Python, TypeScript, JavaScript (ES6+)
-• Backend & Systems: Node.js, Express, Distributed Rate Limiting, REST APIs
-• Visualization & Web: React, React Flow, Vite, HTML5/CSS3
-• Tools & Environments: Git, GitHub, Linux, LaTeX
+• Algorithms Virtual Sandbox
+An interactive execution engine built with TypeScript, React, and React Flow featuring step-by-step state playback, live auxiliary memory inspection, and synchronized pseudocode tracking.
+• Distributed Rate-Limiter API Gateway
+A multi-node API gateway and Token Bucket rate-limiting engine built with Node.js, TypeScript, and Express to handle request quotas and prevent cascading failures.
+• Multi-Paradigm NP-Hard Solver Workbench (In Progress)
+A benchmarking suite in C++17, Python, and FastAPI comparing treewidth DP, DSATUR branch-and-bound, Meet-in-the-Middle, and Z3 reductions across DIMACS and TSPLIB instances.
 
-📌 Featured Engineering Projects
+Tech & Tools
 
-• Distributed Rate-Limiter API Gateway: A multi-node distributed API gateway and Token Bucket rate limiter built with Node.js, TypeScript, and Express to prevent cascading failures and enforce request quotas under high traffic.
-
-
-
-• Algorithms Virtual Sandbox: A deterministic graph algorithm execution engine (BFS, DFS, Prim's, Kruskal's) built with generator-based state snapshots, synchronized pseudocode tracking, and live auxiliary memory inspection.
+• Languages: C++17, Python, TypeScript, JavaScript, Java, SQL
+• Theory & Solvers: Graph Theory, Parameterized Algorithms, Automata Theory, Z3 SMT Solver
+• Web & Systems: Node.js, Express, FastAPI, React, React Flow, Docker, Linux, Git, LaTeX
